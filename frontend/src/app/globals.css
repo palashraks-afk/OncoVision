@@ -16,22 +16,30 @@
 
   /* Ground and surfaces */
   --paper: #ffffff;
-  --paper-2: #f6f7f8;
-  --paper-3: #eceef1;
+  --paper-2: #f2f7f7;
+  --paper-3: #e6efef;
   --surface: #ffffff;
 
   /* Text, stepping down in weight rather than in hue */
-  --ink: #15191e;
-  --ink-2: #3f4751;
-  --ink-3: #5f6874;
-  --ink-4: #868f9a;
+  --ink: #0b2429;
+  --ink-2: #36525a;
+  --ink-3: #55707a;
+  --ink-4: #829aa1;
 
   /* Structure */
-  --rule: #e2e5e9;
-  --rule-strong: #c5ccd4;
+  --rule: #dbe7e7;
+  --rule-strong: #bdd0d1;
+
+  /* Brand: deep teal ink for dark bands, coral for the mark and flags, mint for highlights on dark */
+  --night: #08242a;
+  --night-2: #0c3038;
+  --night-ink: #eaf6f4;
+  --night-ink-2: #b3d0d0;
+  --mint: #8fd8cc;
+  --flag-brand: #ff5a5f;
 
   /* The one accent: clinical teal */
-  --stamp: #0e6a72;
+  --stamp: #0b6e74;
   --stamp-hover: #0a5258;
   --stamp-bg: #eef6f7;
   --stamp-line: #a9cfd3;
@@ -40,7 +48,7 @@
   --stamp-solid-hover: #c3e0e3;
 
   /* Signals, used only for what they mean */
-  --flag: #b42318;
+  --flag: #bf2c34;
   --flag-bg: #fdf0ef;
   --flag-line: #ecb7b2;
 

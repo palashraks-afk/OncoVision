@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { AlertTriangle, ArrowLeft, ClipboardList, Copy, ShieldCheck } from "lucide-react";
+import { AlertTriangle, ClipboardList, Copy, ShieldCheck } from "lucide-react";
 
 // Same resolution as the main page: the Render service is "oncovisonai" (one i short of
 // the project name), and an older service on a similar host must never be trusted.
@@ -174,9 +174,6 @@ export default function NavigatorPage() {
   return (
     <div className="min-h-screen bg-[var(--paper)] text-[var(--ink)] font-sans">
       <div className="max-w-3xl mx-auto px-5 py-8">
-        <a href="/" className="inline-flex items-center gap-2 text-xs font-bold text-[var(--stamp)] mb-6">
-          <ArrowLeft className="w-3.5 h-3.5" /> Back to Oncovision
-        </a>
         <p className="text-xs text-[var(--ink-3)] mb-4">Looking for routine screening advice (mammogram, bowel, lung, cervical, PSA)? Try the <a className="underline" href="/screening">screening lookup</a>.</p>
 
         <h1 className="display text-3xl mb-2">Symptom and lab pattern navigator</h1>

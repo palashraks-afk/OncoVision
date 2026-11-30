@@ -1,8 +1,8 @@
 "use client";
 
-import Link from "next/link";
 import { useMemo, useState } from "react";
-import { ArrowLeft } from "lucide-react";
+import LiquidReveal from "../_fx/LiquidReveal";
+import TubeFlip from "../_fx/TubeFlip";
 
 // Reads three numbers already printed on an ordinary blood report and checks them against the
 // American Gastroenterological Association 2020 guideline on iron-deficiency anaemia. Runs entirely in the
@@ -105,9 +105,18 @@ export default function RedFlagPage() {
 
   return (
     <div className="min-h-screen bg-[var(--paper)] text-[var(--ink)] font-sans">
-      <main className="max-w-2xl mx-auto px-5 py-10 fade-in">
-        <Link href="/" className="inline-flex items-center gap-2 text-xs text-[var(--stamp)] mb-8 print:hidden"><ArrowLeft className="w-4 h-4" /> Back to Oncovision</Link>
+      <section className="check-hero print:hidden">
+        <div className="wrap check-hero-grid">
+          <div>
+            <h2 className="display">It looks like any other report.</h2>
+            <p>Stir it. Two ordinary lines mean something together that neither shows alone.</p>
+            <div className="reveal-actions"><a href="#check" className="btn-solid">Skip to my numbers</a></div>
+          </div>
+          <LiquidReveal />
+        </div>
+      </section>
 
+      <main id="check" className="max-w-2xl mx-auto px-5 py-12 fade-in">
         <h1 className="display text-3xl leading-tight mb-3">Is there a red flag hiding on your blood test?</h1>
         <p className="text-sm text-[var(--ink-2)] leading-relaxed mb-3">
           A routine blood count shows your haemoglobin. If it is low and your ferritin (stored iron) is also low, US gut specialists say
@@ -217,6 +226,8 @@ export default function RedFlagPage() {
           </div>
         )}
       </main>
+
+      <TubeFlip />
     </div>
   );
 }

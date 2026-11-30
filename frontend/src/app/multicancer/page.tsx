@@ -2,8 +2,8 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import { ArrowLeft } from "lucide-react";
 import model from "./model.json";
+import Tunnel from "../_fx/Tunnel";
 
 // Everything here runs in the browser from a lookup table exported by experiments/export_mced_app.py.
 // The law rule, the test numbers and the model are explained on the page and in
@@ -11,6 +11,20 @@ import model from "./model.json";
 
 type Model = { k: number; price: number; covered_percentiles: number[]; risk: Record<string, Record<string, Record<string, number>>> };
 const M = model as Model;
+
+const TILES: [string, string][] = [
+  ["2029", "Coverage starts under Public Law 119-75"], ["65", "The age limit in 2029"], ["+1", "The limit rises by one each year"],
+  ["~12%", "Of Medicare-age cancer deaths reached in 2029"], ["1964", "The birth year at the line"], ["50", "The youngest age covered"],
+  ["11 mo", "At most one test per eleven months"], ["11.4%", "The share in newer survey years"], ["46-58%", "Positive results that were cancer, England trial"],
+  ["110k", "US adults used to fit the risk estimate"], ["73k", "More adults used to check it"], ["0", "Such tests yet shown to cut cancer deaths"],
+];
+const LINES = [
+  "A new law lets Medicare pay for one blood test that looks for many cancers.",
+  "It starts in 2029, and only under age 65.",
+  "The limit rises every year, as fast as you age.",
+  "In 2029 it reaches about 12% of Medicare-age cancer deaths.",
+  "Which side of the line are you on?",
+];
 
 const field = "w-full bg-[var(--paper)] border border-[var(--rule-strong)] px-3 py-2 text-sm text-[var(--ink)] focus:outline-none focus:border-[var(--stamp-line)]";
 const LAW_URL = "https://www.govinfo.gov/content/pkg/BILLS-119hr7148enr/html/BILLS-119hr7148enr.htm";
@@ -70,9 +84,9 @@ export default function MultiCancerPage() {
 
   return (
     <div className="min-h-screen bg-[var(--paper)] text-[var(--ink)] font-sans">
-      <main className="max-w-2xl mx-auto px-5 py-10 fade-in">
-        <Link href="/" className="inline-flex items-center gap-2 text-xs text-[var(--stamp)] mb-8"><ArrowLeft className="w-4 h-4" /> Back to Oncovision</Link>
+      <Tunnel tiles={TILES} lines={LINES} skipTo="#check" skipLabel="Check my birth year" />
 
+      <main id="check" className="max-w-2xl mx-auto px-5 py-12 fade-in">
         <h1 className="display text-3xl leading-tight mb-3">Would Medicare pay for a multi-cancer blood test for you, and would it be worth it?</h1>
         <p className="text-sm text-[var(--ink-2)] leading-relaxed mb-3">
           In February 2026 Congress passed a law (Public Law 119-75) that lets Medicare pay, from 2029, for blood tests that look for

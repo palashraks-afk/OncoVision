@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { AlertTriangle, ArrowLeft, ExternalLink, ShieldCheck } from "lucide-react";
+import { AlertTriangle, ExternalLink, ShieldCheck } from "lucide-react";
 
 // Same resolution as the main page: the Render service is "oncovisonai" (one i short of
 // the project name), and an older service on a similar host must never be trusted.
@@ -80,7 +80,6 @@ export default function ScreeningPage() {
   return (
     <div className="min-h-screen bg-[var(--paper)] text-[var(--ink)] font-sans">
       <div className="max-w-3xl mx-auto px-5 py-8">
-        <a href="/" className="inline-flex items-center gap-2 text-xs text-[var(--stamp)] mb-6"><ArrowLeft className="w-4 h-4" /> Back to Oncovision</a>
         <h1 className="display text-3xl mb-2">Which cancer screenings are you due for?</h1>
         <p className="text-sm text-[var(--ink-2)] mb-5 leading-relaxed">
           Enter your age and a few facts. This lists the routine screenings that the US Preventive Services Task Force recommends
