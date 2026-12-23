@@ -1,0 +1,95 @@
+{
+  "train_accuracy": 1.0,
+  "test_accuracy": 0.9999,
+  "test_nll_raw": 0.0002790019659957776,
+  "test_nll_scaled": 0.00042152247914482464,
+  "classification_report": {
+    "Leukemia": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2000.0
+    },
+    "Colorectal": {
+      "precision": 0.9995002498750625,
+      "recall": 1.0,
+      "f1-score": 0.9997500624843789,
+      "support": 2000.0
+    },
+    "Liver": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2000.0
+    },
+    "Lung": {
+      "precision": 1.0,
+      "recall": 0.9995,
+      "f1-score": 0.9997499374843711,
+      "support": 2000.0
+    },
+    "Healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2000.0
+    },
+    "accuracy": 0.9999,
+    "macro avg": {
+      "precision": 0.9999000499750125,
+      "recall": 0.9999,
+      "f1-score": 0.9998999999937499,
+      "support": 10000.0
+    },
+    "weighted avg": {
+      "precision": 0.9999000499750124,
+      "recall": 0.9999,
+      "f1-score": 0.9998999999937499,
+      "support": 10000.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      2000,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2000,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2000,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      1999,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2000
+    ]
+  ],
+  "best_params": {
+    "n_estimators": 400,
+    "max_depth": 5,
+    "learning_rate": 0.05,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9
+  }
+}

@@ -1,0 +1,9 @@
+,baseline_blood_pattern,colorectal_like_pattern,general_cancer_risk_pattern,leukemia_like_pattern,lifestyle_risk_pattern,liver_like_pattern,lung_like_pattern,mixed_medical_pattern
+baseline_blood_pattern,84,0,0,0,0,0,0,0
+colorectal_like_pattern,0,33499,0,0,0,0,0,0
+general_cancer_risk_pattern,0,0,178000,0,0,0,0,0
+leukemia_like_pattern,0,0,0,30640,0,0,0,0
+lifestyle_risk_pattern,0,0,0,0,4001,0,0,0
+liver_like_pattern,0,0,0,0,0,33058,0,0
+lung_like_pattern,0,0,0,0,0,0,2001,0
+mixed_medical_pattern,0,0,0,0,0,0,0,200
