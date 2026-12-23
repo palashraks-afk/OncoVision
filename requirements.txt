@@ -1,0 +1,9 @@
+﻿streamlit
+pdfplumber
+scikit-learn
+xgboost
+pyreadstat
+pandas
+numpy
+plotly
+reportlab
